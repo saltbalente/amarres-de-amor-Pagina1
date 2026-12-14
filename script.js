@@ -65,7 +65,7 @@
   });
   medir("pagina_lista", { pagina: body.dataset.pagina || "amarres-de-amor" });
 
-  /* Números visibles: +14243551193 → +1 (424) 355-1193 */
+  /* Números visibles: +17864805532 → +1 (786) 480-5532 */
   function formatear(d) {
     d = String(d);
     if (d.length === 11 && d.charAt(0) === "1") return "+1 (" + d.slice(1, 4) + ") " + d.slice(4, 7) + "-" + d.slice(7);
