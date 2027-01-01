@@ -65,7 +65,7 @@
   });
   medir("pagina_lista", { pagina: body.dataset.pagina || "amarres-de-amor" });
 
-  /* Números visibles: +17792617946 → +1 (779) 261-7946 */
+  /* Números visibles: +19015636659 → +1 (901) 563-6659 */
   function formatear(d) {
     d = String(d);
     if (d.length === 11 && d.charAt(0) === "1") return "+1 (" + d.slice(1, 4) + ") " + d.slice(4, 7) + "-" + d.slice(7);
